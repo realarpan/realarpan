@@ -1,13 +1,7 @@
+<h1 align="center">Hey, I am Arpan &#128075;</h1>
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Hey,
-%20I%20am%20Arpan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-
-Stack%20%7C%20AI%20%26%20LLM%20Systems%20%7C%20DevOps&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Hey, I am Arpan banner"/>
-</p>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?
-font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Ignore+the+code%2C+admire+the+effort;Building+
-Python+%26+TypeScript+apps;Shipping+AI+agents+with+LangGraph+%26+FastAPI;Docker%2C+Kubernetes+%26+observability+nerd" alt="Typing intro"/>
+<strong>Ignore the code, admire the effort</strong><br/>
+<sub>Full-Stack &bull; AI &amp; LLM Systems &bull; DevOps</sub>
 </p>
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=realarpan&style=flat-square&color=1f6feb&labelColor=161b22" alt="Profile views"/>&nbsp;
@@ -15,11 +9,17 @@ Python+%26+TypeScript+apps;Shipping+AI+agents+with+LangGraph+%26+FastAPI;Docker%
 alt="GitHub followers"/>&nbsp;
 <img src="https://img.shields.io/github/stars/realarpan?style=flat-square&color=d29922&labelColor=161b22&logo=github&logoColor=white"
 alt="GitHub stars"/>&nbsp;
-<a href="https://arpan.indevs.in">
-<img src="https://img.shields.io/badge/arpan.indevs.in-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="aran.indevs.in"/>
+<a href="https://xinacy.com">
+<img src="https://img.shields.io/badge/xinacy.com-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="xinacy.com"/>
 </a>
 </p>
+<p align="center">
+<img src="https://img.shields.io/badge/Focus-AI_%26_LLM_Agents-161b22?style=flat-square&labelColor=0d1117&color=38bdf8" alt="Focus"/>&nbsp;
+<img src="https://img.shields.io/badge/Stack-Python_%7C_TypeScript-161b22?style=flat-square&labelColor=0d1117&color=3fb950" alt="Stack"/>&nbsp;
+<img src="https://img.shields.io/badge/Based_in-West_Bengal-161b22?style=flat-square&labelColor=0d1117&color=a371f7" alt="Location"/>
+</p>
 <br/>
+
 ## Skills & Tools
 <table width="100%">
 <tr>
