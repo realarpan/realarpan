@@ -1,28 +1,34 @@
-<div align="center">
-  <a href="https://indevs.in">
-    <img src="https://shields.io" alt="Visit Portfolio" />
-  </a>
-</div>
-
-## Languages
-
-<p align="left">
-  <img src="https://vercel.app" alt="Python, JavaScript, TypeScript, HTML, CSS, SQL" />
-</p>
-
 ## Contributions
 
 <div align="center">
-  <img src="https://workers.dev" alt="Activity Graph" width="100%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Xinacy&theme=github-dark&hide_border=true" alt="Activity Graph"/>
+
+<br/>
+<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Xinacy&theme=github-dark&hide_border=true" alt="Activity Graph"/>
+
+<br/>
+<br/>
+
+<img src="https://github-contribution-stats.vercel.app/api/?username=Xinacy&theme=dark" alt="Contribution Snake Animation" width="100%"/>
+
+<br/>
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Xinacy&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xinacy&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="170"/>
+
 </div>
 
-<div align="center">
-  <img height="175" src="https://vercel.app" alt="Arpan's GitHub Stats" />
-  <img height="175" src="https://vercel.app" alt="Most Used Languages" />
-</div>
+<br/>
 
 ## Activity
 
-<div align="center">
-  <img src="https://vercel.app" alt="Profile Summary" width="100%" />
+<div align="center"></div>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Xinacy&theme=github_dark" alt="Profile Summary"/>
+
 </div>
+
+<br/>
