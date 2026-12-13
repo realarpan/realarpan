@@ -1,4 +1,5 @@
 ## Tech Stack
+
 ### 01 / 06 — Languages
 <p>
 <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
@@ -63,12 +64,9 @@ Face"/>
 <img src="https://img.shields.io/badge/Cloudflare%20R2-161b22?style=flat-square&logo=cloudflare&logoColor=F38020"
 alt="Cloudflare R2"/>
 </p>
-## Contributions
 
-<img src="https://github-readme-stats.vercel.app/api?
-username=realarpan&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats"
-height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=realarpan&layout=compact&theme=dark&hide_border=true"
+## Contributions
+<img src="https://github-readme-stats.vercel.app/api?username=realarpan&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats"height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=realarpan&layout=compact&theme=dark&hide_border=true"
 alt="Top Languages" height="170"/>
 <br/>
 ## Activity
