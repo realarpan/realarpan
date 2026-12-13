@@ -2,7 +2,12 @@
 
 ### 01 / 06 — Languages
 <p>
-  <img src="https://skillicons.dev" alt="Languages" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="TypeScript" />
+  <img src="https://shields.io" alt="HTML" />
+  <img src="https://shields.io" alt="CSS" />
+  <img src="https://shields.io" alt="SQL" />
 </p>
 
 ### 02 / 06 — Libraries & Frameworks
@@ -69,7 +74,7 @@
 ## Activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=realarpan&theme=github_dark" alt="Profile Summary" />
-  <br/><br/>
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
+  <img src="https://vercel.app" alt="Profile Summary"/>
 </div>
+
+<br/>
