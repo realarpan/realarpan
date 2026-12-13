@@ -7,7 +7,7 @@
 ## Languages
 
 <p align="left">
-  <img src="https://skillicons.dev" alt="Python, JavaScript, TypeScript, HTML, CSS, SQL" />
+  <img src="https://vercel.app" alt="Python, JavaScript, TypeScript, HTML, CSS, SQL" />
 </p>
 
 ## Contributions
