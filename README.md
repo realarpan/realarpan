@@ -1,8 +1,7 @@
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Hey,
-
 %20I%20am%20Arpan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-
-Stack%20%7C%20AI%20%26%20LLM%20Systems%20%7C%20DevOps&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Hey, I am Arpan banner"/>
+Stack%20%7C%20AI%20%26%20LLM%20Systems%20%7C%20DevOps&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Hey, I am Arpan banner👋/>
 
 </p>
 <p align="center">
@@ -16,8 +15,8 @@ Python+%26+TypeScript+apps;Shipping+AI+agents+with+LangGraph+%26+FastAPI;Docker%
 alt="GitHub followers"/>&nbsp;
 <img src="https://img.shields.io/github/stars/realarpan?style=flat-square&color=d29922&labelColor=161b22&logo=github&logoColor=white"
 alt="GitHub stars"/>&nbsp;
-<a href="https://xinacy.com">
-<img src="https://img.shields.io/badge/xinacy.com-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="xinacy.com"/>
+<a href="https://arpan.indevs.in">
+<img src="https://img.shields.io/badge/arpan.indevs.in-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="aran.indevs.in"/>
 </a>
 </p>
 <br/>
@@ -100,10 +99,7 @@ alt="GitHub stars"/>&nbsp;
 <br/>
 
 ## Contributions
-<img src="https://github-readme-stats.vercel.app/api?
-username=realarpan&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" height="170"/> <img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=realarpan&layout=compact&theme=dark&hide_border=true" alt="Top Languages"
-height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=realarpan&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=realarpan&layout=compact&theme=dark&hide_border=true" alt="Top Languages" height="170"/>
 <br/>
 
 ## Activity
