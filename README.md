@@ -11,6 +11,7 @@
 <img src="https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css3&logoColor=663399" alt="CSS"/>
 <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="SQL"/>
 </p>
+
 ### 02 / 06 — Libraries & frameworks
 <p>
 <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
@@ -27,6 +28,7 @@ alt="WebSockets"/>
 <img src="https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=47848F" alt="Electron"/>
 </p>
 ### 03 / 06 — AI / LLM
+
 <p>
 <img src="https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=38BDF8" alt="LangChain"/>
 <img src="https://img.shields.io/badge/LlamaIndex-161b22?style=flat-square&logo=python&logoColor=FFFFFF" alt="LlamaIndex"/>
@@ -35,12 +37,14 @@ alt="WebSockets"/>
 Face"/>
 <img src="https://img.shields.io/badge/OpenAI%20API-161b22?style=flat-square&logo=openai&logoColor=FFFFFF" alt="OpenAI API"/>
 </p>
+
 ### 04 / 06 — Database
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/
 >
 <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
 </p>
+
 ### 05 / 06 — DevOps
 <p>
 <img src="https://img.shields.io/badge/Sentry-161b22?style=flat-square&logo=sentry&logoColor=A855F7" alt="Sentry"/>
@@ -53,6 +57,7 @@ Face"/>
 >
 <img src="https://img.shields.io/badge/Jenkins-161b22?style=flat-square&logo=jenkins&logoColor=D24939" alt="Jenkins"/>
 </p>
+
 ### 06 / 06 — Infrastructure & data
 <p>
 <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"/>
