@@ -8,14 +8,11 @@
 alt="GitHub followers"/>&nbsp;
 <img src="https://img.shields.io/github/stars/realarpan?style=flat-square&color=d29922&labelColor=161b22&logo=github&logoColor=white"
 alt="GitHub stars"/>&nbsp;
-<a href="https://xinacy.com">
-<img src="https://img.shields.io/badge/xinacy.com-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="xinacy.com"/>
-</a>
-</p>
-<p align="center">
+<a href="https://arpan.indevs.in">
+<img src="https://img.shields.io/badge/arpan.indevs.in-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="arpan.indevs.in"/>
 <img src="https://img.shields.io/badge/Focus-AI_%26_LLM_Agents-161b22?style=flat-square&labelColor=0d1117&color=38bdf8" alt="Focus"/>&nbsp;
-<img src="https://img.shields.io/badge/Stack-Python_%7C_TypeScript-161b22?style=flat-square&labelColor=0d1117&color=3fb950" alt="Stack"/>&nbsp;
 <img src="https://img.shields.io/badge/Based_in-West_Bengal-161b22?style=flat-square&labelColor=0d1117&color=a371f7" alt="Location"/>
+</a>
 </p>
 <br/>
 
