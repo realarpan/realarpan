@@ -1,16 +1,4 @@
 # ✨ Arpan
-<div align="center">
-<br/>
-
-### Software Engineer specializing in AI/ML
-
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=435&lines=Building+things+that+matter;Coffee+%E2%86%92+Code+%E2%86%92+Deploy;Making+AI+less+artificial;Debugging+is+my+cardio" alt="Typing SVG" />
-
-<br/>
-<br/>
-
 ## Portfolio
 <div align="center">
 
@@ -61,6 +49,3 @@
 **⭐ If you find my work interesting, don't forget to star some repos!**
 
 </div>
-
-<!-- Animated wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=120&section=footer"/>
