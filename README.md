@@ -1,5 +1,26 @@
-## Hey, I am Arpan 👋
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Hey,
 
+%20I%20am%20Arpan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-
+Stack%20%7C%20AI%20%26%20LLM%20Systems%20%7C%20DevOps&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Hey, I am Arpan banner"/>
+
+</p>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?
+font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Ignore+the+code%2C+admire+the+effort;Building+
+Python+%26+TypeScript+apps;Shipping+AI+agents+with+LangGraph+%26+FastAPI;Docker%2C+Kubernetes+%26+observability+nerd" alt="Typing intro"/>
+</p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=realarpan&style=flat-square&color=1f6feb&labelColor=161b22" alt="Profile views"/>&nbsp;
+<img src="https://img.shields.io/github/followers/realarpan?style=flat-square&color=238636&labelColor=161b22&logo=github&logoColor=white"
+alt="GitHub followers"/>&nbsp;
+<img src="https://img.shields.io/github/stars/realarpan?style=flat-square&color=d29922&labelColor=161b22&logo=github&logoColor=white"
+alt="GitHub stars"/>&nbsp;
+<a href="https://xinacy.com">
+<img src="https://img.shields.io/badge/xinacy.com-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="xinacy.com"/>
+</a>
+</p>
+<br/>
 ## Skills & Tools
 <table width="100%">
 <tr>
@@ -37,8 +58,7 @@
 <img src="https://cdn.simpleicons.org/python/C084FC" alt="LlamaIndex" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/langchain/4ADE80" alt="LangGraph" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" width="48" height="48"/>&nbsp;&nbsp;
-<img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" alt="OpenAI API" width="48" height="48"/
->&nbsp;&nbsp;
+<img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" alt="OpenAI API" width="48" height="48"/>&nbsp;&nbsp;
 </p>
 </td>
 <td width="50%" valign="top">
@@ -63,6 +83,7 @@
 </p>
 </td>
 <td width="50%" valign="top">
+
 <h3>Infrastructure & data</h3>
 <p>
 <img src="https://cdn.simpleicons.org/redis/FF4438" alt="Redis" width="48" height="48"/>&nbsp;&nbsp;
@@ -79,11 +100,12 @@
 <br/>
 
 ## Contributions
-<img src="https://github-readme-stats.vercel.app/api?username=realarpan&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=realarpan&layout=compact&theme=dark&hide_border=true"
-alt="Top Languages" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?
+username=realarpan&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" height="170"/> <img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=realarpan&layout=compact&theme=dark&hide_border=true" alt="Top Languages"
+height="170"/>
 <br/>
 
 ## Activity
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=realarpan&theme=github_dark"
-alt="Profile Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=realarpan&theme=github_dark" alt="Profile Summary"/>
 <br/>
