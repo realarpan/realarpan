@@ -35,7 +35,8 @@
 <img src="https://cdn.simpleicons.org/python/C084FC" alt="LlamaIndex" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/langchain/4ADE80" alt="LangGraph" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" width="48" height="48"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="OpenAI API" width="48" height="48"/>&nbsp;&nbsp;
+<img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" alt="OpenAI API" width="48" height="48"/
+>&nbsp;&nbsp;
 </p>
 </td>
 <td width="50%" valign="top">
@@ -67,13 +68,13 @@
 <img src="https://cdn.simpleicons.org/caddy/1F88C0" alt="Caddy" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/traefikproxy/24A1C1" alt="Traefik" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" alt="Kafka" width="48" height="48"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/amazons3/569A31" alt="Amazon S3" width="48" height="48"/>&nbsp;&nbsp;
+<img src="https://api.iconify.design/logos/aws-s3.svg" alt="Amazon S3" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/cloudflare/F38020" alt="Cloudflare R2" width="48" height="48"/>&nbsp;&nbsp;
 </p>
 </td>
 </tr>
 </table>
-<br/>>
+<br/>
 
 ## Contributions
 <img src="https://github-readme-stats.vercel.app/api?username=realarpan&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=realarpan&layout=compact&theme=dark&hide_border=true"
