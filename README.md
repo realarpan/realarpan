@@ -2,7 +2,7 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3>01 / 06 — Languages</h3>
+<h3>Languages</h3>
 <p>
 <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" width="48" height="48"/>&nbsp;&nbsp;
@@ -13,7 +13,7 @@
 </p>
 </td>
 <td width="50%" valign="top">
-<h3>02 / 06 — Libraries & frameworks</h3>
+<h3>Libraries & frameworks</h3>
 <p>
 <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" alt="Next.js" width="48" height="48"/>&nbsp;&nbsp;
@@ -29,7 +29,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>03 / 06 — AI / LLM</h3>
+<h3>AI / LLM</h3>
 <p>
 <img src="https://cdn.simpleicons.org/langchain/38BDF8" alt="LangChain" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/python/C084FC" alt="LlamaIndex" width="48" height="48"/>&nbsp;&nbsp;
@@ -40,7 +40,7 @@
 </p>
 </td>
 <td width="50%" valign="top">
-<h3>04 / 06 — Database</h3>
+<h3>Database</h3>
 <p>
 <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB" width="48" height="48"/>&nbsp;&nbsp;
@@ -49,7 +49,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>05 / 06 — DevOps</h3>
+<h3>DevOps</h3>
 <p>
 <img src="https://cdn.simpleicons.org/sentry/A855F7" alt="Sentry" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/prometheus/E6522C" alt="Prometheus" width="48" height="48"/>&nbsp;&nbsp;
@@ -61,7 +61,7 @@
 </p>
 </td>
 <td width="50%" valign="top">
-<h3>06 / 06 — Infrastructure & data</h3>
+<h3>Infrastructure & data</h3>
 <p>
 <img src="https://cdn.simpleicons.org/redis/FF4438" alt="Redis" width="48" height="48"/>&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/nginx/009639" alt="Nginx" width="48" height="48"/>&nbsp;&nbsp;
