@@ -1,7 +1,6 @@
 <h1 align="center">Hey, I am Arpan &#128075;</h1>
 <p align="center">
 <strong>Ignore the code, admire the effort</strong><br/>
-<sub>Full-Stack &bull; AI &amp; LLM Systems &bull; DevOps</sub>
 </p>
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=realarpan&style=flat-square&color=1f6feb&labelColor=161b22" alt="Profile views"/>&nbsp;
