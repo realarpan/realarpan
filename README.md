@@ -1,9 +1,9 @@
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Hey,
 %20I%20am%20Arpan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-
-Stack%20%7C%20AI%20%26%20LLM%20Systems%20%7C%20DevOps&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Hey, I am Arpan banner👋/>
-
+Stack%20%7C%20AI%20%26%20LLM%20Systems%20%7C%20DevOps&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Hey, I am Arpan banner"/>
 </p>
+
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?
 font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Ignore+the+code%2C+admire+the+effort;Building+
