@@ -10,9 +10,9 @@ alt="GitHub followers"/>&nbsp;
 alt="GitHub stars"/>&nbsp;
 <a href="https://arpan.indevs.in">
 <img src="https://img.shields.io/badge/arpan.indevs.in-161b22?style=flat-square&logo=googlechrome&logoColor=58a6ff" alt="arpan.indevs.in"/>
+</a>
 <img src="https://img.shields.io/badge/Focus-AI_%26_LLM_Agents-161b22?style=flat-square&labelColor=0d1117&color=38bdf8" alt="Focus"/>&nbsp;
 <img src="https://img.shields.io/badge/Based_in-West_Bengal-161b22?style=flat-square&labelColor=0d1117&color=a371f7" alt="Location"/>
-</a>
 </p>
 <br/>
 
