@@ -99,5 +99,5 @@ alt="GitHub stars"/>&nbsp;
 <br/>
 
 ## Activity
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=realarpan&theme=github_dark" alt="Profile Summary"/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=realarpan&theme=github-dark-blue&hide_border=true&timezone=IST&mode=weekly)](https://git.io/streak-stats)
 <br/>
