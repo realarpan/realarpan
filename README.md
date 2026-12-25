@@ -99,5 +99,7 @@ alt="GitHub stars"/>&nbsp;
 <br/>
 
 ## Activity
-[![GitHub Streak](https://streak-stats.demolab.com?user=realarpan&theme=github-dark-blue&hide_border=true&timezone=IST&mode=weekly)](https://git.io/streak-stats)
+<p align="center">
+<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=realarpan&theme=dark&hide_border=true&timezone=IST&type=png" alt="GitHub Streak" /></a>
+</p>
 <br/>
